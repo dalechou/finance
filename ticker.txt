@@ -5,5 +5,5 @@ msft
 nvda
 tsm
 iwy
-moat
+fxaix
 vnq
